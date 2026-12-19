@@ -15,4 +15,4 @@
 ---
 
 ### Architecture
- ![My Image](/Images/s3-endpoint.jpg) 
+ ![My Image](/Images/S3-endpoint.jpg) 
