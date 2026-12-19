@@ -14,8 +14,5 @@
 
 ---
 
-### Architecture
- ![My Image](/Images/S3-endpoint.jpg) 
-
- # Architecture
+ ## Architecture
  ![My Image](../Images/S3-endpoint.jpg)
